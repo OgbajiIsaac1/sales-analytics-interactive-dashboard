@@ -1,0 +1,88 @@
+CustomerID,Age,Gender,Country,ProductCategory,PurchaseAmount,PurchaseDate,PaymentMethod,DiscountApplied,PurchaseYear,PurchaseMonth,purchaseDay,PurchaseValueCategory,PurchaseDay,PurchaseMonthName
+1001,56,Female,Usa,Electronics,421.08,2023-01-01,Cash,No,2023,1,1,High Value,1,January
+1002,46,Female,Usa,Books,431.6,2023-01-02,Cash,Yes,2023,1,2,High Value,2,January
+1003,32,Male,Usa,Books,132.62,2023-01-03,Paypal,Yes,2023,1,3,Low Value,3,January
+1004,60,Male,Usa,Home & Kitchen,29.03,2023-01-04,Credit Card,Yes,2023,1,4,Low Value,4,January
+1005,25,Male,Canada,Electronics,158.6,2023-01-05,Paypal,No,2023,1,5,Low Value,5,January
+1006,38,Male,Usa,Home & Kitchen,273.17,2023-01-06,Cash,Yes,2023,1,6,High Value,6,January
+1008,36,Male,Germany,Sports,415.66,2023-01-08,Debit Card,No,2023,1,8,High Value,8,January
+1009,40,Male,Usa,Clothing,143.06,2023-01-09,Credit Card,Yes,2023,1,9,Low Value,9,January
+1010,28,Male,Canada,Clothing,482.97,2023-01-10,Paypal,Yes,2023,1,10,High Value,10,January
+1011,28,Male,Canada,Clothing,234.06,2023-01-11,Cash,No,2023,1,11,Low Value,11,January
+1012,41,Male,Usa,Home & Kitchen,422.59,2023-01-12,Cash,No,2023,1,12,High Value,12,January
+1013,53,Female,Germnay,Sports,105.25,2023-01-13,Paypal,Yes,2023,1,13,Low Value,13,January
+1015,41,Female,Canda,Books,352.76,2023-01-15,Cash,Yes,2023,1,15,High Value,15,January
+1020,61,Female,India,Books,30.12,2023-01-20,Credit Card,No,2023,1,20,Low Value,20,January
+1021,47,Female,Usa,Home & Kitchen,205.42,2023-01-21,Paypal,No,2023,1,21,Low Value,21,January
+1022,55,Female,Usa,Electronics,222.43,2023-01-22,Credit Card,Yes,2023,1,22,Low Value,22,January
+1023,19,Male,Uk,Electronics,374.58,2023-01-23,Paypal,Yes,2023,1,23,High Value,23,January
+1026,29,Male,Uk,Home & Kitchen,49.63,2023-01-26,Credit Card,No,2023,1,26,Low Value,26,January
+1027,39,Female,Canada,Sports,219.87,2023-01-27,Credit Card,Yes,2023,1,27,Low Value,27,January
+1028,61,Female,Usa,Home & Kitchen,347.36,2023-01-28,Debit Card,Yes,2023,1,28,High Value,28,January
+1031,59,Female,Usa,Clothing,226.75,2023-01-31,Credit Card,Yes,2023,1,31,Low Value,31,January
+1032,45,Female,Canada,Sports,127.5,2023-02-01,Debit Card,Yes,2023,2,1,Low Value,1,February
+1033,33,Female,Usa,Electronics,56.0,2023-02-02,Credit Card,No,2023,2,2,Low Value,2,February
+1035,64,Male,Uk,Electronics,467.96,2023-02-04,Paypal,Yes,2023,2,4,High Value,4,February
+1036,61,Male,India,Sports,322.75,2023-02-05,Credit Card,Yes,2023,2,5,High Value,5,February
+1037,20,Male,Germany,Books,263.18,2023-02-06,Cash,No,2023,2,6,High Value,6,February
+1038,54,Male,Usa,Sports,331.98,2023-02-07,Cash,No,2023,2,7,High Value,7,February
+1039,24,Male,Usa,Home & Kitchen,223.48,2023-02-08,Credit Card,No,2023,2,8,Low Value,8,February
+1040,38,Female,Canada,Books,367.72,2023-02-09,Credit Card,No,2023,2,9,High Value,9,February
+1041,26,Male,Uk,Home & Kitchen,33.38,2023-02-10,Paypal,No,2023,2,10,Low Value,10,February
+1042,56,Male,Germany,Electronics,287.36,2023-02-11,Cash,No,2023,2,11,High Value,11,February
+1043,35,Male,India,Electronics,87.74,2023-02-12,Credit Card,No,2023,2,12,Low Value,12,February
+1044,21,Female,Uk,Books,68.88,2023-02-13,Paypal,Yes,2023,2,13,Low Value,13,February
+1045,42,Male,India,Books,177.52,2023-02-14,Cash,Yes,2023,2,14,Low Value,14,February
+1046,31,Male,Canada,Sports,54.98,2023-02-15,Debit Card,Yes,2023,2,15,Low Value,15,February
+1047,26,Female,Canada,Sports,56.14,2023-02-16,Paypal,Yes,2023,2,16,Low Value,16,February
+1050,37,Male,India,Electronics,95.91,2023-02-19,Paypal,Yes,2023,2,19,Low Value,19,February
+1051,45,Male,Uk,Sports,18.41,2023-02-20,Debit Card,No,2023,2,20,Low Value,20,February
+1052,64,Male,Canada,Sports,384.05,2023-02-21,Paypal,No,2023,2,21,High Value,21,February
+1053,24,Female,Usa,Electronics,405.39,2023-02-22,Cash,Yes,2023,2,22,High Value,22,February
+1054,61,Female,Usa,Sports,179.69,2023-02-23,Credit Card,Yes,2023,2,23,Low Value,23,February
+1055,25,Female,India,Home & Kitchen,237.69,2023-02-24,Credit Card,No,2023,2,24,Low Value,24,February
+1056,64,Male,Canada,Books,328.39,2023-02-25,Paypal,Yes,2023,2,25,High Value,25,February
+1057,52,Male,Germany,Electronics,33.55,2023-02-26,Cash,Yes,2023,2,26,Low Value,26,February
+1058,31,Male,Canada,Books,475.08,2023-02-27,Credit Card,No,2023,2,27,High Value,27,February
+1059,34,Female,India,Sports,444.47,2023-02-28,Cash,Yes,2023,2,28,High Value,28,February
+1060,53,Male,India,Sports,137.84,2023-03-01,Paypal,No,2023,3,1,Low Value,1,March
+1061,57,Male,Canada,Electronics,17.5,2023-03-02,Credit Card,Yes,2023,3,2,Low Value,2,March
+1062,21,Female,India,Home & Kitchen,467.38,2023-03-03,Cash,No,2023,3,3,High Value,3,March
+1063,19,Male,Canada,Clothing,255.51,2023-03-04,Credit Card,No,2023,3,4,High Value,4,March
+1064,23,Female,Uk,Electronics,274.29,2023-03-05,Paypal,No,2023,3,5,High Value,5,March
+1065,59,Female,Canada,Clothing,345.14,2023-03-06,Cash,Yes,2023,3,6,High Value,6,March
+1066,21,Female,Canada,Clothing,311.77,2023-03-07,Credit Card,No,2023,3,7,High Value,7,March
+1067,46,Male,India,Home & Kitchen,472.51,2023-03-08,Paypal,Yes,2023,3,8,High Value,8,March
+1068,35,Male,India,Clothing,472.68,2023-03-09,Credit Card,Yes,2023,3,9,High Value,9,March
+1069,43,Male,Usa,Clothing,434.93,2023-03-10,Credit Card,Yes,2023,3,10,High Value,10,March
+1070,61,Male,Usa,Home & Kitchen,321.84,2023-03-11,Debit Card,Yes,2023,3,11,High Value,11,March
+1071,51,Male,Uk,Clothing,402.47,2023-03-12,Debit Card,No,2023,3,12,High Value,12,March
+1072,27,Male,Usa,Clothing,341.81,2023-03-13,Paypal,No,2023,3,13,High Value,13,March
+1073,53,Male,Canada,Clothing,290.95,2023-03-14,Debit Card,Yes,2023,3,14,High Value,14,March
+1074,31,Female,India,Electronics,72.97,2023-03-15,Paypal,Yes,2023,3,15,Low Value,15,March
+1075,48,Male,Usa,Electronics,407.49,2023-03-16,Debit Card,No,2023,3,16,High Value,16,March
+1076,32,Female,Usa,Electronics,412.11,2023-03-17,Credit Card,Yes,2023,3,17,High Value,17,March
+1077,25,Male,Uk,Home & Kitchen,316.71,2023-03-18,Paypal,No,2023,3,18,High Value,18,March
+1078,31,Male,Uk,Sports,412.01,2023-03-19,Paypal,Yes,2023,3,19,High Value,19,March
+1079,40,Male,Canada,Clothing,329.23,2023-03-20,Credit Card,Yes,2023,3,20,High Value,20,March
+1080,57,Female,India,Clothing,111.28,2023-03-21,Paypal,No,2023,3,21,Low Value,21,March
+1081,38,Female,Uk,Home & Kitchen,144.24,2023-03-22,Paypal,Yes,2023,3,22,Low Value,22,March
+1082,33,Female,Usa,Clothing,115.15,2023-03-23,Debit Card,No,2023,3,23,Low Value,23,March
+1083,62,Female,India,Electronics,194.86,2023-03-24,Paypal,Yes,2023,3,24,Low Value,24,March
+1084,35,Male,India,Sports,29.09,2023-03-25,Cash,Yes,2023,3,25,Low Value,25,March
+1085,64,Female,Usa,Books,312.94,2023-03-26,Credit Card,Yes,2023,3,26,High Value,26,March
+1086,41,Male,Uk,Clothing,174.91,2023-03-27,Debit Card,No,2023,3,27,Low Value,27,March
+1087,43,Male,Usa,Electronics,331.3,2023-03-28,Debit Card,Yes,2023,3,28,High Value,28,March
+1088,42,Female,India,Books,198.84,2023-03-29,Cash,Yes,2023,3,29,Low Value,29,March
+1089,62,Female,Germany,Sports,343.99,2023-03-30,Credit Card,Yes,2023,3,30,High Value,30,March
+1090,58,Female,Germany,Books,176.91,2023-03-31,Credit Card,Yes,2023,3,31,Low Value,31,March
+1091,46,Female,Canada,Electronics,137.74,2023-04-01,Debit Card,No,2023,4,1,Low Value,1,April
+1092,32,Female,Usa,Books,253.06,2023-04-02,Paypal,No,2023,4,2,Low Value,2,April
+1093,62,Female,Usa,Home & Kitchen,349.52,2023-04-03,Debit Card,Yes,2023,4,3,High Value,3,April
+1094,18,Female,Canada,Books,180.68,2023-04-04,Credit Card,No,2023,4,4,Low Value,4,April
+1095,42,Female,Canada,Clothing,468.96,2023-04-05,Cash,Yes,2023,4,5,High Value,5,April
+1096,24,Male,Canada,Clothing,29.2,2023-04-06,Debit Card,Yes,2023,4,6,Low Value,6,April
+1097,26,Female,India,Home & Kitchen,214.79,2023-04-07,Credit Card,Yes,2023,4,7,Low Value,7,April
+1098,41,Female,Usa,Electronics,484.11,2023-04-08,Debit Card,No,2023,4,8,High Value,8,April
+1099,18,Male,India,Clothing,278.51,2023-04-09,Paypal,No,2023,4,9,High Value,9,April
+1100,61,Female,Canada,Sports,217.5,2023-04-10,Debit Card,No,2023,4,10,Low Value,10,April

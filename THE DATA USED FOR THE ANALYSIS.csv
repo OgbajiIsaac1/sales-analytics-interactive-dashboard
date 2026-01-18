@@ -1,0 +1,101 @@
+CustomerID,Age,Gender,Country,ProductCategory,PurchaseAmount,PurchaseDate,PaymentMethod,DiscountApplied
+1001,56,Female,USA,Electronics,421.08,1/1/23,Cash,No
+1002,46,Female,USA,Books,431.6,1/2/23,Cash,Yes
+1003,32,Male,USA,Books,132.62,1/3/23,PayPal,Yes
+1004,60,Male,USA,Home & Kitchen,29.03,1/4/23,Credit Card,Yes
+1005,25,Male,Canada,Electronics,158.6,1/5/23,PayPal,No
+1006,38,Male,USA,Home & Kitchen,273.17,1/6/23,Cash,Yes
+1007,56,Female,India,Electronics,0,1/7/23,Cash,No
+1008,36,Male,Germany,Sports,415.66,1/8/23,Debit Card,No
+1009,40,Male,USA,Clothing,143.06,1/9/23,Credit Card,Y
+1010,28,Male,Canada,Clothing,482.97,1/10/23,PayPal,Y
+1011,28,Male,Canada,Clothing,234.06,1/11/23,Cash,No
+1012,41,Male,USA,Home & Kitchen,422.59,1/12/23,Cash,NO
+1013,53,Female,GERMNAY,Sports,105.25,1/13/23,PayPal,Yes
+1014,57,Male,USA,Electronics,0,1/14/23,Debit Card,Yes
+1015,41,Female,CANDA,Books,352.76,1/15/23,Cash,Yes
+1016,20,Male,UK,Electronics,0,1/16/23,Credit Card,Yes
+1017,39,Female,India,Books,0,1/17/23,Cash,Yes
+1018,19,Male,Canada,Electronics,0,1/18/23,Credit Card,No
+1019,0,Male,USA,Sports,0,1/19/23,PayPal,No
+1020,61,Female,India,Books,30.12,1/20/23,Credit Card,No
+1021,47,Female,USA,Home & Kitchen,205.42,1/21/23,PayPal,No
+1022,55,Female,USA,Electronics,222.43,1/22/23,Credit Card,Yes
+1023,19,Male,UK,Electronics,374.58,1/23/23,PayPal,Yes
+1024,38,Female,India,Books,0,1/24/23,Credit Card,Yes
+1025,0,Male,India,Home & Kitchen,100.32,1/25/23,Debit Card,No
+1026,29,Male,UK,Home & Kitchen,49.63,1/26/23,Credit Card,No
+1027,39,Female,Canada,Sports,219.87,1/27/23,Credit Card,Yes
+1028,61,Female,USA,Home & Kitchen,347.36,1/28/23,Debit Card,Yes
+1029,0,Male,Germany,Home & Kitchen,38.51,1/29/23,Cash,No
+1030,44,Male,USA,Home & Kitchen,0,1/30/23,Cash,No
+1031,59,Female,USA,Clothing,226.75,1/31/23,Credit Card,Yes
+1032,45,Female,Canada,Sports,127.5,2/1/23,Debit Card,Yes
+1033,33,Female,USA,Electronics,56,2/2/23,Credit Card,No
+1034,0,Male,UK,Books,99.6,2/3/23,PayPal,Yes
+1035,64,Male,UK,Electronics,467.96,2/4/23,PayPal,Yes
+1036,61,Male,India,Sports,322.75,2/5/23,Credit Card,Yes
+1037,20,Male,Germany,Books,263.18,2/6/23,Cash,No
+1038,54,Male,USA,Sports,331.98,2/7/23,Cash,No
+1039,24,Male,USA,Home & Kitchen,223.48,2/8/23,Credit Card,No
+1040,38,Female,Canada,Books,367.72,2/9/23,Credit Card,No
+1041,26,Male,UK,Home & Kitchen,33.38,2/10/23,PayPal,No
+1042,56,Male,Germany,Electronics,287.36,2/11/23,Cash,No
+1043,35,Male,India,Electronics,87.74,2/12/23,Credit Card,No
+1044,21,Female,UK,Books,68.88,2/13/23,PayPal,Yes
+1045,42,Male,India,Books,177.52,2/14/23,Cash,Yes
+1046,31,Male,Canada,Sports,54.98,2/15/23,Debit Card,Yes
+1047,26,Female,Canada,Sports,56.14,2/16/23,PayPal,Yes
+,,,,,,,,Yes
+,,,,,,,,Yes
+1050,37,Male,India,Electronics,95.91,2/19/23,PayPal,Yes
+1051,45,Male,UK,Sports,18.41,2/20/23,Debit Card,No
+1052,64,Male,Canada,Sports,384.05,2/21/23,PayPal,No
+1053,24,Female,USA,Electronics,405.39,2/22/23,Cash,Yes
+1054,61,Female,USA,Sports,179.69,2/23/23,Credit Card,Yes
+1055,25,Female,India,Home & Kitchen,237.69,2/24/23,Credit Card,No
+1056,64,Male,Canada,Books,328.39,2/25/23,PayPal,Yes
+1057,52,Male,Germany,Electronics,33.55,2/26/23,Cash,Yes
+1058,31,Male,Canada,Books,475.08,2/27/23,Credit Card,No
+1059,34,Female,India,Sports,444.47,2/28/23,Cash,Yes
+1060,53,Male,India,Sports,137.84,3/1/23,PayPal,No
+1061,57,Male,Canada,Electronics,17.5,3/2/23,Credit Card,Yes
+1062,21,Female,India,Home & Kitchen,467.38,3/3/23,Cash,No
+1063,19,Male,Canada,Clothing,255.51,3/4/23,Credit Card,No
+1064,23,Female,UK,Electronics,274.29,3/5/23,PayPal,No
+1065,59,Female,Canada,Clothing,345.14,3/6/23,Cash,Yes
+1066,21,Female,Canada,Clothing,311.77,3/7/23,Credit Card,No
+1067,46,Male,India,Home & Kitchen,472.51,3/8/23,PayPal,Yes
+1068,35,Male,India,Clothing,472.68,3/9/23,Credit Card,Yes
+1069,43,Male,USA,Clothing,434.93,3/10/23,Credit Card,Yes
+1070,61,Male,USA,Home & Kitchen,321.84,3/11/23,Debit Card,Yes
+1071,51,Male,UK,Clothing,402.47,3/12/23,Debit Card,No
+1072,27,Male,USA,Clothing,341.81,3/13/23,PayPal,No
+1073,53,Male,Canada,Clothing,290.95,3/14/23,Debit Card,Yes
+1074,31,Female,India,Electronics,72.97,3/15/23,PayPal,Yes
+1075,48,Male,USA,Electronics,407.49,3/16/23,Debit Card,No
+1076,32,Female,USA,Electronics,412.11,3/17/23,Credit Card,Yes
+1077,25,Male,UK,Home & Kitchen,316.71,3/18/23,PayPal,No
+1078,31,Male,UK,Sports,412.01,3/19/23,PayPal,Yes
+1079,40,Male,Canada,Clothing,329.23,3/20/23,Credit Card,Yes
+1080,57,Female,India,Clothing,111.28,3/21/23,PayPal,No
+1081,38,Female,UK,Home & Kitchen,144.24,3/22/23,PayPal,Yes
+1082,33,Female,USA,Clothing,115.15,3/23/23,Debit Card,No
+1083,62,Female,India,Electronics,194.86,3/24/23,PayPal,Yes
+1084,35,Male,India,Sports,29.09,3/25/23,Cash,Yes
+1085,64,Female,USA,Books,312.94,3/26/23,Credit Card,Yes
+1086,41,Male,UK,Clothing,174.91,3/27/23,Debit Card,No
+1087,43,Male,USA,Electronics,331.3,3/28/23,Debit Card,Yes
+1088,42,Female,India,Books,198.84,3/29/23,Cash,Yes
+1089,62,Female,Germany,Sports,343.99,3/30/23,Credit Card,Yes
+1090,58,Female,Germany,Books,176.91,3/31/23,Credit Card,Yes
+1091,46,Female,Canada,Electronics,137.74,4/1/23,Debit Card,No
+1092,32,Female,USA,Books,253.06,4/2/23,PayPal,No
+1093,62,Female,USA,Home & Kitchen,349.52,4/3/23,Debit Card,Yes
+1094,18,Female,Canada,Books,180.68,4/4/23,Credit Card,No
+1095,42,Female,Canada,Clothing,468.96,4/5/23,Cash,Yes
+1096,24,Male,Canada,Clothing,29.2,4/6/23,Debit Card,Yes
+1097,26,Female,India,Home & Kitchen,214.79,4/7/23,Credit Card,Yes
+1098,41,Female,USA,Electronics,484.11,4/8/23,Debit Card,No
+1099,18,Male,India,Clothing,278.51,4/9/23,PayPal,No
+1100,61,Female,Canada,Sports,217.5,4/10/23,Debit Card,No
